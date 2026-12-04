@@ -1,0 +1,7 @@
+# Ambiente virtual e cache do Python
+.venv/
+venv/
+__pycache__/
+
+# Credenciais locais (proteção futura)
+.env
