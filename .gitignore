@@ -5,3 +5,7 @@ __pycache__/
 
 # Credenciais locais (proteção futura)
 .env
+
+
+# Rascunhos locais de estudo (não sobem para o GitHub) APAGAR APÓS A CORREÇÃO NA SILVER
+rascunho_das_colunas.py
