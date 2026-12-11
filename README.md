@@ -1,5 +1,12 @@
+**Autor:** Diego Nogueira  
+**Curso:** Engenharia e Arquitetura de Dados — SCTEC / SENAI (Módulo 2 — Atividade Prática 1: Modelagem dimensional e desenvolvimento de ETL)  
+**GitHub:** [DiegoNogueira-DataAnalyst](https://github.com/DiegoNogueira-DataAnalyst)  
+**Data:** Dezembro de 2026  
 
-# Pipeline ETL e Modelagem Dimensional — Compras Públicas (PNCP / Controladoria)
+---
+
+
+# Modelagem dimensional e desenvolvimento de ETL — ATIVIDADE PRÁTICA 1
 
 Projeto desenvolvido para a **Atividade Prática 1 (Módulo 2 — Engenharia e Arquitetura de Dados | SCTEC / SENAI)**. O objetivo da solução é estruturar um pipeline ETL (*Extract, Transform, Load*) completo em **Python** e **SQL** para ingerir dados públicos do Portal Nacional de Contratações Públicas (**PNCP**), aplicar regras rigorosas de saneamento, auditoria e qualidade de dados, e carregar um modelo dimensional (**Star Schema**) no banco analítico **PostgreSQL (`pncp_controladoria`)**.
 
